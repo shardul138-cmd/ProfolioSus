@@ -1,0 +1,1 @@
+- cover-ritual.jpg: Photo by AlamaCreative on Pixabay (https://pixabay.com/photos/coffee-drink-drinking-coffee-cup-1792135/)
