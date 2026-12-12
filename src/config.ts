@@ -24,9 +24,9 @@ export const brand = {
   email: "",
   discord: {
     /** e.g. "susaim" — leave empty and the site shows a setup state instead. */
-    username: "",
+    username: "susaim69",
     /** Optional full invite link, e.g. "https://discord.gg/xxxx". */
-    inviteUrl: "",
+    inviteUrl: "https://discord.gg/susaimslots",
   },
   /** e.g. { label: "SellAuth", href: "https://sellauth.com/..." } */
   socials: [] as { label: string; href: string }[],
